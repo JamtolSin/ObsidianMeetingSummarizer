@@ -1,0 +1,608 @@
+{
+	"nodes": [
+		{
+			"id": "g_user",
+			"type": "group",
+			"x": -60,
+			"y": -120,
+			"width": 3100,
+			"height": 400,
+			"color": "4",
+			"label": "👤 사용자"
+		},
+		{
+			"id": "g_ai",
+			"type": "group",
+			"x": -60,
+			"y": 1120,
+			"width": 3100,
+			"height": 300,
+			"color": "2",
+			"label": "🤖 외부 AI (API)"
+		},
+		{
+			"id": "g_vault",
+			"type": "group",
+			"x": -60,
+			"y": 340,
+			"width": 3100,
+			"height": 260,
+			"color": "5",
+			"label": "🗂️ 옵시디언 볼트 (파일)"
+		},
+		{
+			"id": "g_plugin",
+			"type": "group",
+			"x": -60,
+			"y": 720,
+			"width": 3100,
+			"height": 260,
+			"color": "6",
+			"label": "🧩 플러그인"
+		},
+		{
+			"id": "g_ex",
+			"type": "group",
+			"x": 2340,
+			"y": 1140,
+			"width": 680,
+			"height": 260,
+			"label": "📌 노드 하나를 열면 (예시)"
+		},
+		{
+			"id": "ph1",
+			"type": "text",
+			"text": "# ① 회의 중",
+			"x": 0,
+			"y": -300,
+			"width": 600,
+			"height": 80
+		},
+		{
+			"id": "ph2",
+			"type": "text",
+			"text": "# ② 회의 직후",
+			"x": 680,
+			"y": -300,
+			"width": 600,
+			"height": 80
+		},
+		{
+			"id": "u1",
+			"type": "text",
+			"text": "🎤 **회의 시작**\n옵시디언에서 회의 노트 템플릿 열기",
+			"x": 0,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "u4",
+			"type": "text",
+			"text": "📎 **회의 종료**\nmp3를 볼트에 넣고 노트에 링크",
+			"x": 680,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "ph3",
+			"type": "text",
+			"text": "# ③ 정리 (STT → 정리 → 캔버스)",
+			"x": 1360,
+			"y": -300,
+			"width": 600,
+			"height": 80
+		},
+		{
+			"id": "ph4",
+			"type": "text",
+			"text": "# ④ 탐색 · 공유",
+			"x": 2040,
+			"y": -300,
+			"width": 940,
+			"height": 80
+		},
+		{
+			"id": "u5",
+			"type": "text",
+			"text": "▶️ **Whisper 플러그인으로 받아쓰기**\n회의 노트를 연 채로 실행 → 노트에 바로 삽입",
+			"x": 1020,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "u6",
+			"type": "text",
+			"text": "▶️ **명령: 정리**\n회의 노트에서 실행 → 회의록 생성",
+			"x": 1360,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "u7",
+			"type": "text",
+			"text": "▶️ **명령: 캔버스 생성**\n검토한 회의록에서 실행",
+			"x": 1700,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "u8",
+			"type": "text",
+			"text": "🔍 **캔버스 탐색**\n노드 클릭 → 설명 · 원래 발언",
+			"x": 2040,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "u11",
+			"type": "text",
+			"text": "📤 **공유**\nHTML로 내보내 참석자에게 전달",
+			"x": 2720,
+			"y": 0,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "v2",
+			"type": "text",
+			"text": "🎧 **meeting.mp3**\n노트에 ![[ ]]로 임베드",
+			"x": 680,
+			"y": 400,
+			"width": 260,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "u10",
+			"type": "text",
+			"text": "🔗 **타고 들어가기**\n관련 노드로 이동",
+			"x": 2380,
+			"y": 100,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "v4",
+			"type": "text",
+			"text": "🗺️ **회의.canvas**\n+ 노드별 노트 파일들",
+			"x": 2040,
+			"y": 400,
+			"width": 260,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "p1",
+			"type": "text",
+			"text": "**Whisper 플러그인** (기존)\nnikdanilov/whisper-obsidian-plugin",
+			"x": 1020,
+			"y": 780,
+			"width": 260,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "p2",
+			"type": "text",
+			"text": "**정리 · 캔버스 생성기** ⭐직접 개발\n① 회의 노트 → 회의록\n② 회의록 → 분류 JSON",
+			"x": 1700,
+			"y": 780,
+			"width": 260,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "p3",
+			"type": "text",
+			"text": "**JSON → .canvas 변환** ⭐직접 개발\n노드 배치 + 노드 노트 생성",
+			"x": 2040,
+			"y": 780,
+			"width": 260,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "p4",
+			"type": "text",
+			"text": "**HTML 내보내기**\n.canvas → 공유용 웹페이지",
+			"x": 2720,
+			"y": 780,
+			"width": 260,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "a1",
+			"type": "text",
+			"text": "**Whisper API**\n한국어 STT, 텍스트만\n(1시간 ≈ 500원)",
+			"x": 1020,
+			"y": 1180,
+			"width": 260,
+			"height": 140,
+			"color": "2"
+		},
+		{
+			"id": "a2",
+			"type": "text",
+			"text": "**LLM**\n① 정리: 요약 회의록 + 다듬은 받아쓰기\n② 분류: 주제 / 결정사항 / 참석자 할 일 / 타부서 협업 / 미해결 질문\n→ JSON으로 출력",
+			"x": 1700,
+			"y": 1180,
+			"width": 300,
+			"height": 220,
+			"color": "2"
+		},
+		{
+			"id": "ex",
+			"type": "text",
+			"text": "**[참석자 할 일] 견적서 정리**\n- 설명: 다음 주 예산 회의 전 견적 비교표 작성\n- 담당 / 기한: 재현 · 금요일\n- 원래 발언: \"견적은 재현 씨가 정리해 주세요\"\n- 관련 노드: [[주제 - 예산]] · [[미해결 - 업체 선정]]",
+			"x": 2380,
+			"y": 1180,
+			"width": 600,
+			"height": 180
+		},
+		{
+			"id": "v1",
+			"type": "text",
+			"text": "📝 **회의노트.md**\n메모 + Whisper 받아쓰기 (입력은 이 노트 하나)",
+			"x": 340,
+			"y": 340,
+			"width": 260,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "u2",
+			"type": "text",
+			"text": "✍️ **노트 작성**\n회의하면서 키워드·메모 기록",
+			"x": 360,
+			"y": -60,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "u3",
+			"type": "text",
+			"text": "🔴 **mp3 녹음**\n폰 또는 PC로 동시에 녹음",
+			"x": 360,
+			"y": 120,
+			"width": 260,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "7fa0b7196a09d089",
+			"type": "group",
+			"label": "🛠️ 프레임워크 · 기술 스택 (위 열과 같은 세로줄)",
+			"x": -60,
+			"y": 1480,
+			"width": 3100,
+			"height": 440,
+			"color": "3"
+		},
+		{
+			"id": "be2b85929cef9055",
+			"type": "text",
+			"x": 0,
+			"y": 1540,
+			"width": 600,
+			"height": 300,
+			"text": "**녹음 · 노트 작성**\n- 노트: Obsidian (데스크톱/모바일)\n- 녹음: Obsidian 코어 플러그인 *Audio recorder* 또는 폰 기본 녹음 앱\n- 폰 → PC 이동: Obsidian Sync / Git / 클라우드 폴더 동기화\n\n> 여기는 만들 게 없음, 기존 도구 조합",
+			"color": "3"
+		},
+		{
+			"id": "fb7e122094130ff3",
+			"type": "text",
+			"x": 680,
+			"y": 1540,
+			"width": 600,
+			"height": 300,
+			"text": "**플러그인 본체** ⭐\n- TypeScript + Obsidian Plugin API\n- 템플릿: obsidian-sample-plugin (esbuild 번들)\n- 플러그인 ID: `meeting-assistant`\n- 커맨드 팔레트 명령: `정리`, `캔버스 생성`, `HTML 내보내기`\n- 파일 읽기/쓰기: `app.vault` API\n\n> 새로 만드는 건 사실상 이 플러그인 하나",
+			"color": "3"
+		},
+		{
+			"id": "9953f26f6ecf45e1",
+			"type": "text",
+			"x": 1360,
+			"y": 1540,
+			"width": 320,
+			"height": 340,
+			"text": "**STT**\n- 기존 Whisper 플러그인 (nikdanilov)\n- 내부적으로 OpenAI `whisper-1` 호출\n- 결과는 평문 텍스트, 타임스탬프 없음\n\n> 직접 만들지 않는다",
+			"color": "3"
+		},
+		{
+			"id": "3eccb231ab7927c1",
+			"type": "text",
+			"x": 1700,
+			"y": 1540,
+			"width": 320,
+			"height": 340,
+			"text": "**LLM 정리 · 분류**\n- 호출: Obsidian `requestUrl` (CORS 회피)\n- 출력: Structured Outputs / JSON Schema\n  → ① 회의록 ② 5갈래 노드 + 관계 + 근거 인용\n- 모델은 교체 가능하게 설정값으로",
+			"color": "3"
+		},
+		{
+			"id": "25da884a8c54a543",
+			"type": "text",
+			"x": 2040,
+			"y": 1540,
+			"width": 300,
+			"height": 340,
+			"text": "**캔버스 생성**\n- 포맷: JSON Canvas 1.0\n- 자동 배치: elkjs 또는 dagre\n- 노드별 노트 .md 생성 → 캔버스엔 file 노드로 연결",
+			"color": "3"
+		},
+		{
+			"id": "4b5f5fe42aa6a805",
+			"type": "text",
+			"x": 2720,
+			"y": 1540,
+			"width": 280,
+			"height": 340,
+			"text": "**HTML 내보내기**\n- 오픈소스 JSON Canvas 뷰어 활용\n- 또는 직접: 노드=div, 선=SVG\n- 단일 HTML 파일로 공유",
+			"color": "3"
+		},
+		{
+			"id": "u12",
+			"type": "text",
+			"x": 1360,
+			"y": 140,
+			"width": 260,
+			"height": 120,
+			"text": "👀 **회의록 검토**\n고유명사 · 화자 · 빠진 결정 수정"
+		},
+		{
+			"id": "v5",
+			"type": "text",
+			"x": 1360,
+			"y": 400,
+			"width": 260,
+			"height": 140,
+			"text": "📑 **회의록 - 회의노트.md**\n요약 회의록 + 다듬은 받아쓰기"
+		}
+	],
+	"edges": [
+		{
+			"id": "e1",
+			"fromNode": "u1",
+			"fromSide": "right",
+			"toNode": "u2",
+			"toSide": "left"
+		},
+		{
+			"id": "e2",
+			"fromNode": "u1",
+			"fromSide": "right",
+			"toNode": "u3",
+			"toSide": "left"
+		},
+		{
+			"id": "e3",
+			"fromNode": "u2",
+			"fromSide": "right",
+			"toNode": "u4",
+			"toSide": "left"
+		},
+		{
+			"id": "e4",
+			"fromNode": "u3",
+			"fromSide": "right",
+			"toNode": "u4",
+			"toSide": "left"
+		},
+		{
+			"id": "e5",
+			"fromNode": "u2",
+			"fromSide": "left",
+			"toNode": "v1",
+			"toSide": "top",
+			"label": "저장"
+		},
+		{
+			"id": "e6",
+			"fromNode": "u4",
+			"fromSide": "bottom",
+			"toNode": "v2",
+			"toSide": "top",
+			"label": "첨부"
+		},
+		{
+			"id": "e7",
+			"fromNode": "u4",
+			"fromSide": "right",
+			"toNode": "u5",
+			"toSide": "left"
+		},
+		{
+			"id": "e8",
+			"fromNode": "u5",
+			"fromSide": "bottom",
+			"toNode": "p1",
+			"toSide": "top",
+			"label": "실행"
+		},
+		{
+			"id": "e9",
+			"fromNode": "v2",
+			"fromSide": "bottom",
+			"toNode": "p1",
+			"toSide": "left",
+			"label": "음성 입력"
+		},
+		{
+			"id": "e10",
+			"fromNode": "p1",
+			"fromSide": "bottom",
+			"toNode": "a1",
+			"toSide": "top",
+			"label": "음성 전송"
+		},
+		{
+			"id": "e14",
+			"fromNode": "u7",
+			"fromSide": "bottom",
+			"toNode": "p2",
+			"toSide": "top",
+			"label": "실행"
+		},
+		{
+			"id": "e17",
+			"fromNode": "p2",
+			"fromSide": "bottom",
+			"toNode": "a2",
+			"toSide": "top",
+			"label": "프롬프트"
+		},
+		{
+			"id": "e18",
+			"fromNode": "a2",
+			"fromSide": "right",
+			"toNode": "p3",
+			"toSide": "bottom",
+			"label": "분류 JSON"
+		},
+		{
+			"id": "e19",
+			"fromNode": "p3",
+			"fromSide": "top",
+			"toNode": "v4",
+			"toSide": "bottom",
+			"label": "생성"
+		},
+		{
+			"id": "e20",
+			"fromNode": "v4",
+			"fromSide": "top",
+			"toNode": "u8",
+			"toSide": "bottom",
+			"label": "열기"
+		},
+		{
+			"id": "e22",
+			"fromNode": "u8",
+			"fromSide": "right",
+			"toNode": "u10",
+			"toSide": "left"
+		},
+		{
+			"id": "e23",
+			"fromNode": "u10",
+			"fromSide": "top",
+			"toNode": "u8",
+			"toSide": "top",
+			"label": "반복 탐색"
+		},
+		{
+			"id": "e24",
+			"fromNode": "u8",
+			"fromSide": "top",
+			"toNode": "u7",
+			"toSide": "top",
+			"label": "수정 후 재생성"
+		},
+		{
+			"id": "e26",
+			"fromNode": "u10",
+			"fromSide": "right",
+			"toNode": "u11",
+			"toSide": "left"
+		},
+		{
+			"id": "e27",
+			"fromNode": "u11",
+			"fromSide": "bottom",
+			"toNode": "p4",
+			"toSide": "top",
+			"label": "실행"
+		},
+		{
+			"id": "e28",
+			"fromNode": "v4",
+			"fromSide": "bottom",
+			"toNode": "ex",
+			"toSide": "left",
+			"label": "노드 상세"
+		},
+		{
+			"id": "e11",
+			"fromNode": "p1",
+			"fromSide": "top",
+			"toNode": "v1",
+			"toSide": "bottom",
+			"label": "받아쓰기 삽입"
+		},
+		{
+			"id": "e12",
+			"fromNode": "u5",
+			"fromSide": "right",
+			"toNode": "u6",
+			"toSide": "left"
+		},
+		{
+			"id": "e13",
+			"fromNode": "u12",
+			"fromSide": "right",
+			"toNode": "u7",
+			"toSide": "left"
+		},
+		{
+			"id": "e15",
+			"fromNode": "v1",
+			"fromSide": "bottom",
+			"toNode": "p2",
+			"toSide": "top",
+			"label": "① 회의 노트"
+		},
+		{
+			"id": "e29",
+			"fromNode": "u6",
+			"fromSide": "bottom",
+			"toNode": "p2",
+			"toSide": "top",
+			"label": "실행"
+		},
+		{
+			"id": "e30",
+			"fromNode": "p2",
+			"fromSide": "top",
+			"toNode": "v5",
+			"toSide": "bottom",
+			"label": "① 회의록 생성"
+		},
+		{
+			"id": "e31",
+			"fromNode": "v5",
+			"fromSide": "top",
+			"toNode": "u12",
+			"toSide": "bottom",
+			"label": "검토"
+		},
+		{
+			"id": "e32",
+			"fromNode": "v5",
+			"fromSide": "right",
+			"toNode": "p2",
+			"toSide": "top",
+			"label": "② 회의록"
+		},
+		{
+			"id": "e33",
+			"fromNode": "u6",
+			"fromSide": "bottom",
+			"toNode": "u12",
+			"toSide": "top"
+		}
+	]
+}
